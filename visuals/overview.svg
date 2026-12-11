@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="410" viewBox="0 0 900 410" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<title id="title">Pico USB Oscilloscope — Triggered trace example</title><desc id="desc">Illustration • 100 Hz sine wave at 20 kSamples/s</desc>
+<defs><marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L12 6L0 12Z" fill="#23508a"/></marker></defs>
+<rect x="1" y="1" width="898" height="408" rx="16" fill="#fff" stroke="#b7c9d5"/>
+<rect x="1" y="1" width="898" height="7" rx="3" fill="#23508a"/>
+<text x="28" y="44" fill="#16283a" font-size="26" font-weight="700">Triggered trace example</text>
+<text x="28" y="69" fill="#42596d" font-size="15">Illustration • 100 Hz sine wave at 20 kSamples/s</text>
+<rect x="103" y="110" width="733" height="211" rx="2" fill="#f4f8fc" stroke="#b7c9d5" stroke-width="1.6"/>
+<polyline points="104,120 836,120" fill="none" stroke="#cfdae5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="88" y="125" font-size="14" fill="#42596d" text-anchor="end" font-weight="500">4 V</text>
+<polyline points="104,167.5 836,167.5" fill="none" stroke="#cfdae5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="88" y="172.5" font-size="14" fill="#42596d" text-anchor="end" font-weight="500">3 V</text>
+<polyline points="104,215 836,215" fill="none" stroke="#cfdae5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="88" y="220" font-size="14" fill="#42596d" text-anchor="end" font-weight="500">2 V</text>
+<polyline points="104,262.5 836,262.5" fill="none" stroke="#cfdae5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="88" y="267.5" font-size="14" fill="#42596d" text-anchor="end" font-weight="500">1 V</text>
+<polyline points="104,310 836,310" fill="none" stroke="#cfdae5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="88" y="315" font-size="14" fill="#42596d" text-anchor="end" font-weight="500">0 V</text>
+<polyline points="105,110 105,321" fill="none" stroke="#cfdae5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="105" y="346" font-size="14" fill="#42596d" text-anchor="middle" font-weight="500">0</text>
+<polyline points="225,110 225,321" fill="none" stroke="#cfdae5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="225" y="346" font-size="14" fill="#42596d" text-anchor="middle" font-weight="500">5</text>
+<polyline points="345,110 345,321" fill="none" stroke="#cfdae5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="345" y="346" font-size="14" fill="#42596d" text-anchor="middle" font-weight="500">10</text>
+<polyline points="465,110 465,321" fill="none" stroke="#cfdae5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="465" y="346" font-size="14" fill="#42596d" text-anchor="middle" font-weight="500">15</text>
+<polyline points="585,110 585,321" fill="none" stroke="#cfdae5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="585" y="346" font-size="14" fill="#42596d" text-anchor="middle" font-weight="500">20</text>
+<polyline points="705,110 705,321" fill="none" stroke="#cfdae5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="705" y="346" font-size="14" fill="#42596d" text-anchor="middle" font-weight="500">25</text>
+<polyline points="825,110 825,321" fill="none" stroke="#cfdae5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="825" y="346" font-size="14" fill="#42596d" text-anchor="middle" font-weight="500">30</text>
+<text x="470" y="378" font-size="14" fill="#42596d" text-anchor="middle" font-weight="500">Time (ms)</text>
+<polyline points="225,110 225,321" fill="none" stroke="#b3442b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<polyline points="105,215.00 109,221.21 113,227.34 117,233.35 121,239.15 125,244.69 129,249.90 133,254.73 137,259.12 141,263.04 145,266.42 149,269.24 153,271.47 157,273.08 161,274.05 165,274.38 169,274.05 173,273.08 177,271.47 181,269.24 185,266.42 189,263.04 193,259.12 197,254.73 201,249.90 205,244.69 209,239.15 213,233.35 217,227.34 221,221.21 225,215.00 229,208.79 233,202.66 237,196.65 241,190.85 245,185.31 249,180.10 253,175.27 257,170.88 261,166.96 265,163.58 269,160.76 273,158.53 277,156.92 281,155.95 285,155.63 289,155.95 293,156.92 297,158.53 301,160.76 305,163.58 309,166.96 313,170.88 317,175.27 321,180.10 325,185.31 329,190.85 333,196.65 337,202.66 341,208.79 345,215.00 349,221.21 353,227.34 357,233.35 361,239.15 365,244.69 369,249.90 373,254.73 377,259.12 381,263.04 385,266.42 389,269.24 393,271.47 397,273.08 401,274.05 405,274.38 409,274.05 413,273.08 417,271.47 421,269.24 425,266.42 429,263.04 433,259.12 437,254.73 441,249.90 445,244.69 449,239.15 453,233.35 457,227.34 461,221.21 465,215.00 469,208.79 473,202.66 477,196.65 481,190.85 485,185.31 489,180.10 493,175.27 497,170.88 501,166.96 505,163.58 509,160.76 513,158.53 517,156.92 521,155.95 525,155.63 529,155.95 533,156.92 537,158.53 541,160.76 545,163.58 549,166.96 553,170.88 557,175.27 561,180.10 565,185.31 569,190.85 573,196.65 577,202.66 581,208.79 585,215.00 589,221.21 593,227.34 597,233.35 601,239.15 605,244.69 609,249.90 613,254.73 617,259.12 621,263.04 625,266.42 629,269.24 633,271.47 637,273.08 641,274.05 645,274.38 649,274.05 653,273.08 657,271.47 661,269.24 665,266.42 669,263.04 673,259.12 677,254.73 681,249.90 685,244.69 689,239.15 693,233.35 697,227.34 701,221.21 705,215.00 709,208.79 713,202.66 717,196.65 721,190.85 725,185.31 729,180.10 733,175.27 737,170.88 741,166.96 745,163.58 749,160.76 753,158.53 757,156.92 761,155.95 765,155.63 769,155.95 773,156.92 777,158.53 781,160.76 785,163.58 789,166.96 793,170.88 797,175.27 801,180.10 805,185.31 809,190.85 813,196.65 817,202.66 821,208.79 825,215.00" fill="none" stroke="#23508a" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="225" cy="215" r="5" fill="#b3442b" stroke="none" stroke-width="1.8"/>
+<text x="236" y="142" font-size="15" fill="#b3442b" text-anchor="start" font-weight="700">Rising trigger at 2.0 V</text>
+</svg>
