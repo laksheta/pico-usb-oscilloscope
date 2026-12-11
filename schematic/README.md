@@ -6,6 +6,8 @@ The 22 kΩ divider maps a 0–5 V input to 0–2.5 V. A Schottky pair clamps the
 
 [![Open full-size wiring schematic](wiring.svg)](wiring.svg)
 
+[Run the LTspice model or view its screenshot](ltspice/README.md)
+
 ## Connections
 
 | From | To | Notes |
