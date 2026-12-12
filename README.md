@@ -1,17 +1,15 @@
 # Pico USB Oscilloscope
 
-A single-channel USB scope for plotting slow 0–5 V signals from low-energy bench circuits. An RP2040 samples a buffered half-scale input and sends blocks to a laptop.
+A single-channel USB scope for plotting slow 0–5 V signals from low-energy bench circuits. An RP2040 samples a buffered half-scale input and sends blocks to a laptop. Parts for the base build cost about **Rp140.500–285.500** before shipping and tools.
 
-![Project overview](visuals/overview.svg)
-
-**Parts budget** Rp140.500–285.500 for the base build, before shipping and tools. See the BOM for price sources.
+[![Low-voltage signal path from the analog input through the Pico to a laptop](visuals/overview.svg)](visuals/README.md)
 
 ## Project files
 
-- [LTspice simulation](schematic/ltspice/README.md) with an editable schematic, screenshot, and reference measurements
-- [Bill of materials](bom/README.md) with quantities, prices and purchase links
-- [Wiring schematic](schematic/README.md) with pin connections and checks
-- [Visual overview](visuals/README.md) with its full-size drawing
+- [Visual overview](visuals/README.md) of the analog front end, Pico, and laptop
+- [Bill of materials](bom/README.md) with quantities, prices, and purchase links
+- [Wiring schematic](schematic/README.md) for the input divider, clamps, buffer, and Pico
+- [LTspice simulation](schematic/ltspice/README.md) of the analog front end, with a screenshot and reference measurements
 
 ## First build
 
