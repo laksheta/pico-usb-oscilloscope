@@ -15,3 +15,8 @@ The analog front end is modeled in LTspice. The first prototype targets 20 kSamp
 - [LTspice analog front-end model](schematic/ltspice/README.md)
 - [Build and test plan](tests/README.md)
 - [Bill of materials](bom/README.md)
+
+---
+
+**Created by** kl · [krishnalaksheta@gmail.com](mailto:krishnalaksheta@gmail.com)  
+**Generated with** AI: Codex (OpenAI)
