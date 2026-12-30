@@ -19,4 +19,4 @@ The analog front end is modeled in LTspice. The first prototype targets 20 kSamp
 ---
 
 **Created by** kl · [krishnalaksheta@gmail.com](mailto:krishnalaksheta@gmail.com)  
-**Generated with** AI: Codex (OpenAI)
+**Generated with** AI: Codex (OpenAI), Gemini (Google)
